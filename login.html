@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login – CampusConnect</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="login">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L3 7l9 5 9-5-9-5z"/><path d="M3 17l9 5 9-5"/><path d="M3 12l9 5 9-5"/></svg>
+        </span>
+        <span class="brand-text">Campus<span>Connect</span></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="browse.html" class="nav-link">Browse Items</a></li>
+          <li><a href="report-lost.html" class="nav-link">Report Lost</a></li>
+          <li><a href="report-found.html" class="nav-link">Report Found</a></li>
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions" id="navActions"></div>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="browse.html" class="nav-link">Browse Items</a>
+      <a href="report-lost.html" class="nav-link">Report Lost</a>
+      <a href="report-found.html" class="nav-link">Report Found</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <div class="mobile-menu-actions" id="mobileMenuActions"></div>
+    </div>
+  </header>
+
+  <main class="main-content auth-section">
+    <div class="container">
+      <div class="auth-card">
+        <aside class="auth-aside">
+          <div>
+            <span style="display:inline-block; padding:5px 12px; border-radius:999px; background:rgba(255,255,255,0.14); font-size:0.78rem; font-weight:600; margin-bottom:16px;">Student Access Portal</span>
+            <h2>Welcome back to CampusConnect</h2>
+            <p>Sign in with your university credentials to track your lost/found reports, respond to claims, and manage your student dashboard.</p>
+            <ul class="auth-feature-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                Track active lost and found submissions
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                Mark reunited items as claimed in one click
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                Auto-fill contact details when reporting
+              </li>
+            </ul>
+          </div>
+
+          <div class="demo-box">
+            <strong>Demo Student Account (For Presentation)</strong>
+            Email: <code>aarav.sharma@campus.edu</code><br>
+            Student ID: <code>CS2023042</code> &bull; Password: <code>student123</code>
+            <div style="margin-top:10px;">
+              <button type="button" id="fillDemoBtn" class="btn btn-white btn-sm">Fill Demo Credentials</button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="auth-form-pane">
+          <h1>Student Login</h1>
+          <p class="auth-subtitle">Enter your campus email or Student ID to continue.</p>
+
+          <form id="loginForm">
+            <div class="form-group">
+              <label class="form-label" for="loginEmail">Campus Email or Student ID <span class="req">*</span></label>
+              <input type="text" class="form-control" id="loginEmail" required placeholder="e.g. aarav.sharma@campus.edu or CS2023042">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loginPassword">Password <span class="req">*</span></label>
+              <div class="password-wrap">
+                <input type="password" class="form-control" id="loginPassword" required placeholder="Enter your password">
+                <button type="button" class="password-toggle" data-target="loginPassword" aria-label="Show password">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:22px; font-size:0.88rem;">
+              <label style="display:inline-flex; align-items:center; gap:8px; cursor:pointer; color:var(--text-body);">
+                <input type="checkbox" checked> Keep me signed in
+              </label>
+              <a href="register.html" style="color:var(--primary); font-weight:600;">New student?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Sign In to Dashboard</button>
+          </form>
+
+          <p class="auth-footer-link">
+            Don't have a CampusConnect account? <a href="register.html">Register as a Student</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0; border:none;">
+        <span>&copy; 2026 CampusConnect – College Lost and Found Portal.</span>
+        <span><a href="index.html">Back to Home</a> &bull; <a href="browse.html">Browse Items</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
